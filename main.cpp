@@ -32,3 +32,13 @@ int main() {
 
     }
     cout << "Мінімум: " << minVal << " Максимум: " << maxVal << endl;
+    cout << "3. Парні числа: ";
+    for (int i = 0; i < n; i++) {
+        if (numbers[i] % 2 == 0) {
+            cout << numbers[i] << " ";
+        }
+    }
+    cout << endl;
+
+    return 0;
+}
